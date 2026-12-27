@@ -23,7 +23,7 @@ You can add it to a save you already have. If you have already been to Ark in th
 
 ## Install
 
-Subscribe on the Steam Workshop, or download the zip from the [releases](https://github.com/teppuM/meitou-age-of-industry/releases), unpack the `AgeOfIndustry` folder into Kenshi's `mods` folder and switch the mod on in the launcher.
+Subscribe on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3864449833), or download the zip from the [releases](https://github.com/teppuM/meitou-age-of-industry/releases), unpack the `AgeOfIndustry` folder into Kenshi's `mods` folder and switch the mod on in the launcher.
 
 ## Languages
 
