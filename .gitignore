@@ -1,0 +1,12 @@
+bin/
+obj/
+out/
+release/
+test/
+workshop/
+FEATURES.md
+research/
+model/renders/
+model/probe.py
+model/render_vanilla.py
+__pycache__/
