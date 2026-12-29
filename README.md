@@ -1,3 +1,5 @@
+> **Moved:** Age of Industry now lives in the shared [Kenshi Mods by Jame](https://github.com/teppuM/Kenshi-Mods-by-Jame/tree/main/age-of-industry) repository. Please report new issues on the [shared issue tracker](https://github.com/teppuM/Kenshi-Mods-by-Jame/issues) and find future releases on the [shared releases page](https://github.com/teppuM/Kenshi-Mods-by-Jame/releases).
+
 # Age of Industry
 
 A mod for [MeitouClient](https://meitou.kenshi.wiki) (0.36.0 or newer) that makes eleven base-game items craftable. Kenshi sells them, but no player can make them. The original Kenshi is not supported yet.
